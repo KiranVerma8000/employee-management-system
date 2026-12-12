@@ -7,6 +7,9 @@ import org.springframework.boot.test.context.SpringBootTest;
 class BackendApplicationTests {
 
 	@Test
+	void shouldDemonstratePipelineFailure() {
+    org.junit.jupiter.api.Assertions.assertEquals(10, 5);
+	}
 	void contextLoads() {
 	}
 
