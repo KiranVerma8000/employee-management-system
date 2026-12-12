@@ -11,9 +11,4 @@ class BackendApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-
-	@Test
-    void shouldDemonstratePipelineFailure() {
-        assertEquals(10, 5);
-    }
 }
